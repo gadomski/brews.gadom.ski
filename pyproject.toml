@@ -8,10 +8,10 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
-    "anthropic>=0.111.0",
-    "boto3>=1.43.36",
-    "fastapi>=0.138.0",
-    "pillow>=11.0.0",
+    "anthropic>=0.116.0",
+    "boto3>=1.43.48",
+    "fastapi>=0.139.0",
+    "pillow>=12.3.0",
     "pydantic>=2.13.4",
     "pydantic-settings>=2.14.2",
     "python-multipart>=0.0.32",
@@ -33,11 +33,11 @@ build-backend = "uv_build"
 dev = [
     "basedpyright>=1.39.9",
     "botocore[crt]>=1.43.38",
-    "httpx2>=2.5.0",
+    "httpx2>=2.7.0",
     "pytest>=9.1.1",
-    "ruff>=0.15.18",
+    "ruff>=0.15.21",
     "types-boto3[essential]>=1.43.38",
-    "uvicorn>=0.49.0",
+    "uvicorn>=0.51.0",
 ]
 
 [tool.uv.workspace]
