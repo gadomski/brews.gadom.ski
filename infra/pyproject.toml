@@ -8,7 +8,7 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
-    "aws-cdk-lib>=2.260.0",
+    "aws-cdk-lib>=2.262.1",
 ]
 
 [project.scripts]
